@@ -12,7 +12,7 @@ Download `silhouettes-for-scale.physcadplugin` from [Releases](../../releases) a
 
 The toolbar button shows or hides the panel. The commands *Insert silhouette* and *List silhouettes* put a silhouette into a sketch.
 
-The silhouettes come from Parametric SVG. See [CREDITS.md](CREDITS.md).
+The silhouettes come from Parametric SVG - a 2D parametric CAD program (Not released). See [CREDITS.md](CREDITS.md).
 
 ## License
 
