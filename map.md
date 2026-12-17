@@ -1,4 +1,4 @@
-# PhysCAD-Silhouettes
+# PhysCAD-Silhouettes (offentligt: Popfugl/silhouettes-for-scale)
 
 PhysCAD-plugin, der indsætter PSVG's størrelsessilhuetter som skitser.
 
