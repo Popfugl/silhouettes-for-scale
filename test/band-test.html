@@ -1,0 +1,20 @@
+<!doctype html><meta charset="utf-8">
+<!-- The band panel with a mock PhysCAD camera. Slider = camera distance (log10 mm). -->
+<body style="margin:0;background:#d5d9df;font-family:sans-serif">
+<div style="position:fixed;left:380px;top:10px;color:#333">distance <input id="d" type="range" min="-3" max="13" step="0.01" value="2.6" style="width:400px"> <span id="dv"></span></div>
+<div id="panel" style="position:fixed;left:0;top:0;width:360px;height:166px;--text:#1d1f23;color:var(--text)">
+<script>
+const cmds={};let D=400;
+window.physcad={commands:{register:c=>cmds[c.id]=c,run:async(n,a)=>{if(cmds[n])return cmds[n].run(a||{});if(n==='view.camera')return{position:[0,-D,0],target:[0,0,0]};return{}}},
+ui:{addToolbarButton(){},openPanel:async()=>{},closePanel:async()=>{},toast:(...a)=>console.log(...a)},storage:{set:async()=>{},get:async()=>null},tx:(t)=>t};
+document.getElementById('d').oninput=e=>{D=10**+e.target.value;document.getElementById('dv').textContent=D.toPrecision(3)+' mm'};
+</script><script src="../plugin/main.js"></script><style>
+  html, body { margin: 0; padding: 0; overflow: hidden; height: 166px; }
+  #stage { position: absolute; left: 0; top: 0; width: 100%; height: calc(100% - 22px); color: var(--text, #222); }
+  #legend { position: absolute; left: 12px; right: 12px; bottom: 4px; font: 11.5px var(--mono, ui-monospace, monospace);
+    color: var(--text, #222); opacity: 0.85; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+</style>
+<svg id="stage" xmlns="http://www.w3.org/2000/svg"></svg>
+<div id="legend"></div>
+
+<style>#stage{height:144px}#legend{top:146px;bottom:auto}</style><script src="../plugin/band.js"></script></div>

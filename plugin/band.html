@@ -1,0 +1,9 @@
+<style>
+  html, body { margin: 0; padding: 0; overflow: hidden; height: 100%; }
+  #stage { position: absolute; left: 0; top: 0; width: 100%; height: calc(100% - 22px); color: var(--text, #222); }
+  #legend { position: absolute; left: 12px; right: 12px; bottom: 4px; font: 11.5px var(--mono, ui-monospace, monospace);
+    color: var(--text, #222); opacity: 0.85; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+</style>
+<svg id="stage" xmlns="http://www.w3.org/2000/svg"></svg>
+<div id="legend"></div>
+<script src="band.js"></script>

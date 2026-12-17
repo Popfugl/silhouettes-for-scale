@@ -1,0 +1,246 @@
+[
+ [
+  "Bacterium",
+  "27d35deb",
+  0.005,
+  "tall",
+  "Arcadia Science",
+  "https://www.phylopic.org/images/27d35deb-98bb-4833-8121-8750f35cd09b",
+  "CC0 1.0"
+ ],
+ [
+  "Yeast-cell",
+  "bfe69629",
+  0.008,
+  "tall",
+  "Arcadia Science",
+  "https://www.phylopic.org/images/bfe69629-5eaf-4260-a021-176ed3f23eeb",
+  "CC0 1.0"
+ ],
+ [
+  "Pollen-grain",
+  "pollen",
+  0.025,
+  "across",
+  "Claude (drawn for Parametric SVG)",
+  "",
+  "CC0 1.0"
+ ],
+ [
+  "Tetrahymena",
+  "33c005d1",
+  0.05,
+  "tall",
+  "Arcadia Science",
+  "https://www.phylopic.org/images/33c005d1-d607-4c76-9e70-fce49e1ee934",
+  "CC0 1.0"
+ ],
+ [
+  "Human-egg-cell",
+  "egg",
+  0.12,
+  "across",
+  "Claude (drawn for Parametric SVG)",
+  "",
+  "CC0 1.0"
+ ],
+ [
+  "Volvox",
+  "ab5abba0",
+  0.5,
+  "across",
+  "Arcadia Science",
+  "https://www.phylopic.org/images/ab5abba0-21b6-4e25-9fe5-29e09c96f4c7",
+  "CC0 1.0"
+ ],
+ [
+  "Flea",
+  "8537a53a",
+  1.5,
+  "tall",
+  "T. Michael Keesey",
+  "https://www.phylopic.org/images/8537a53a-541a-47af-a1db-b97e8a4bc81d",
+  "CC0 1.0"
+ ],
+ [
+  "Fruit-fly",
+  "c5564abf",
+  3,
+  "tall",
+  "Andy Wilson",
+  "https://www.phylopic.org/images/c5564abf-a920-4ee3-a6a1-02c4eca1a671",
+  "CC0 1.0"
+ ],
+ [
+  "Ladybug",
+  "ladybug",
+  7,
+  "tall",
+  "Melissa Broussard (spots, seam and pronotum line added by Claude)",
+  "https://www.phylopic.org/images/984448b7-2ada-4e49-aaf1-3dcb7b056532",
+  "CC BY 3.0"
+ ],
+ [
+  "MicroSD-card",
+  "microsd",
+  15,
+  "tall",
+  "Claude (drawn for Parametric SVG)",
+  "",
+  "CC0 1.0"
+ ],
+ [
+  "Mouse",
+  "dd0a795e",
+  50,
+  "tall",
+  "Mozillian",
+  "https://www.phylopic.org/images/dd0a795e-4be3-4f99-a084-2427c1319d31",
+  "CC0 1.0"
+ ],
+ [
+  "House-sparrow",
+  "3a4cdd72",
+  150,
+  "tall",
+  "Andy Wilson",
+  "https://www.phylopic.org/images/3a4cdd72-e553-40ad-838e-3b23037b2010",
+  "CC0 1.0"
+ ],
+ [
+  "Cat",
+  "81e1f778",
+  300,
+  "tall",
+  "Mozillian",
+  "https://www.phylopic.org/images/81e1f778-d176-47ba-a0c4-01f54e1157a9",
+  "CC0 1.0",
+  0.729
+ ],
+ [
+  "Dog",
+  "d3e8133c",
+  700,
+  "tall",
+  "Mozillian",
+  "https://www.phylopic.org/images/d3e8133c-e669-4881-9111-b44145f94212",
+  "CC0 1.0"
+ ],
+ [
+  "Horse",
+  "b302ceef",
+  1700,
+  "tall",
+  "Mozillian",
+  "https://www.phylopic.org/images/b302ceef-072c-471c-bc7d-164c428dd57a",
+  "CC0 1.0"
+ ],
+ [
+  "Giraffe",
+  "b35f867d",
+  5500,
+  "tall",
+  "T. Michael Keesey",
+  "https://www.phylopic.org/images/b35f867d-26e8-4c48-806e-0f07f18b1844",
+  "CC BY-SA 3.0"
+ ],
+ [
+  "Oak-tree",
+  "oak",
+  20000,
+  "tall",
+  "Claude (drawn for Parametric SVG)",
+  "",
+  "CC0 1.0"
+ ],
+ [
+  "Rundetaarn",
+  "rundetaarn",
+  41550,
+  "tall",
+  "Claude (drawn for Parametric SVG)",
+  "",
+  "CC0 1.0"
+ ],
+ [
+  "Great-Pyramid-of-Giza",
+  "keops",
+  138500,
+  "tall",
+  "Claude (drawn for Parametric SVG)",
+  "",
+  "CC0 1.0"
+ ],
+ [
+  "Eiffel-Tower",
+  "eiffel",
+  330000,
+  "tall",
+  "Claude (drawn for Parametric SVG)",
+  "",
+  "CC0 1.0"
+ ],
+ [
+  "Mount-Fuji",
+  "fuji",
+  3776000,
+  "tall",
+  "Claude, from SRTM elevation data (NASA/USGS, public domain) via Terrain Tiles on AWS",
+  "https://registry.opendata.aws/terrain-tiles/",
+  "CC0 1.0"
+ ],
+ [
+  "Mount-Everest",
+  "everest",
+  8849000,
+  "tall",
+  "Claude, summit from SRTM elevation data (NASA/USGS, public domain) via Terrain Tiles on AWS; flanks stylised",
+  "https://registry.opendata.aws/terrain-tiles/",
+  "CC0 1.0"
+ ],
+ [
+  "The-Moon",
+  "moon",
+  3474800000,
+  "across",
+  "Claude (drawn for Parametric SVG)",
+  "",
+  "CC0 1.0"
+ ],
+ [
+  "Earth",
+  "earth",
+  12742000000,
+  "across",
+  "Claude; coastlines from Natural Earth (public domain)",
+  "https://www.naturalearthdata.com/",
+  "CC0 1.0"
+ ],
+ [
+  "Jupiter",
+  "jupiter",
+  139820000000,
+  "across",
+  "Claude (drawn for Parametric SVG)",
+  "",
+  "CC0 1.0"
+ ],
+ [
+  "Saturn",
+  "saturn",
+  273550000000,
+  "across",
+  "Claude (drawn for Parametric SVG)",
+  "",
+  "CC0 1.0"
+ ],
+ [
+  "The-Sun",
+  "sun",
+  1392700000000,
+  "across",
+  "Claude (drawn for Parametric SVG)",
+  "",
+  "CC0 1.0"
+ ]
+]

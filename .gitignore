@@ -1,0 +1,4 @@
+dist/
+feature-request/
+.DS_Store
+*\[conflicted\]*

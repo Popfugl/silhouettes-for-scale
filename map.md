@@ -1,0 +1,13 @@
+# PhysCAD-Silhouettes
+
+PhysCAD-plugin, der indsætter PSVG's størrelsessilhuetter som skitser.
+
+- `src/`: pluginnets kilder (plugin.json, main.js uden data, band.html/js = det svævende skala-panel, icon.svg)
+- `tools/build.js`: læser `tools/items.json` + SVG'erne i `~/dev/psvg-silhouettes/final-s` og skriver `plugin/` (main.js med data foran) og `dist/psvg-silhouettes.physcadplugin`
+- `plugin/`: genereret; det er den mappe, man peger "Developer: load from folder…" på
+- Byg: `node tools/build.js`
+- `test/band-test.html` + `test/serve.js`: skala-panelet med et falsk PhysCAD-kamera og en zoom-skyder (launch.json: `physcad-band-test`)
+
+- `feature-request/`: text (`request.md`) and picture (`now-vs-wanted.png`, built by `make.py` from two PhysCAD captures) for PhysCAD's feature requests, 13/12-2026
+- 0.3.1: `panelOpened`/`panelClosed` keep `bandOpen` right when the panel is closed with its X
+- Deling (17/12): README.md, CREDITS.md (genereret fra items.json; Ladybug CC BY 3.0 og Giraffe CC BY-SA 3.0 kræver kredit), LICENSE (MIT for koden), docs/now-vs-wanted.png. Git lokalt; offentligt repo + release kun efter Lausts ja.
