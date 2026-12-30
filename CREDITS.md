@@ -10,14 +10,14 @@
 | [Volvox](https://www.phylopic.org/images/ab5abba0-21b6-4e25-9fe5-29e09c96f4c7) | 500 µm across | Arcadia Science | CC0 1.0 |
 | [Flea](https://www.phylopic.org/images/8537a53a-541a-47af-a1db-b97e8a4bc81d) | 1.5 mm tall | T. Michael Keesey | CC0 1.0 |
 | [Fruit fly](https://www.phylopic.org/images/c5564abf-a920-4ee3-a6a1-02c4eca1a671) | 3 mm tall | Andy Wilson | CC0 1.0 |
-| [Ladybug](https://www.phylopic.org/images/984448b7-2ada-4e49-aaf1-3dcb7b056532) | 7 mm tall | Melissa Broussard (spots, seam and pronotum line added by Claude) | CC BY 3.0 |
+| Ladybug | 7 mm tall | Claude (drawn for Parametric SVG) | CC0 1.0 |
 | MicroSD card | 1.5 cm tall | Claude (drawn for Parametric SVG) | CC0 1.0 |
 | [Mouse](https://www.phylopic.org/images/dd0a795e-4be3-4f99-a084-2427c1319d31) | 5 cm tall | Mozillian | CC0 1.0 |
 | [House sparrow](https://www.phylopic.org/images/3a4cdd72-e553-40ad-838e-3b23037b2010) | 15 cm tall | Andy Wilson | CC0 1.0 |
 | [Cat](https://www.phylopic.org/images/81e1f778-d176-47ba-a0c4-01f54e1157a9) | 30 cm tall | Mozillian | CC0 1.0 |
 | [Dog](https://www.phylopic.org/images/d3e8133c-e669-4881-9111-b44145f94212) | 70 cm tall | Mozillian | CC0 1.0 |
 | [Horse](https://www.phylopic.org/images/b302ceef-072c-471c-bc7d-164c428dd57a) | 1.7 m tall | Mozillian | CC0 1.0 |
-| [Giraffe](https://www.phylopic.org/images/b35f867d-26e8-4c48-806e-0f07f18b1844) | 5.5 m tall | T. Michael Keesey | CC BY-SA 3.0 |
+| [Giraffe](https://www.phylopic.org/images/7a0981e5-7614-4922-8e92-42098499cc8b) | 5.5 m tall | Matthew Speight (mirrored) | CC0 1.0 |
 | Oak tree | 20 m tall | Claude (drawn for Parametric SVG) | CC0 1.0 |
 | Rundetaarn | 41.5 m tall | Claude (drawn for Parametric SVG) | CC0 1.0 |
 | Great Pyramid of Giza | 138 m tall | Claude (drawn for Parametric SVG) | CC0 1.0 |
@@ -30,4 +30,4 @@
 | Saturn | 273,550 km across | Claude (drawn for Parametric SVG) | CC0 1.0 |
 | The Sun | 1,392,700 km across | Claude (drawn for Parametric SVG) | CC0 1.0 |
 
-CC BY and CC BY-SA silhouettes keep their license; everything else is CC0.
+Every silhouette is CC0: use them freely, no credit required.

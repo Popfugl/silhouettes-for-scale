@@ -1,7 +1,7 @@
 {
   "id": "com.popfugl.psvg-silhouettes",
   "name": "Silhouettes for Scale",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "author": "Parametric SVG",
   "description": "Size-reference silhouettes from Parametric SVG (a bacterium to the Sun) in a band that follows the view zoom, so you always see the scale.",
   "apiVersion": 1,

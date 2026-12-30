@@ -6,7 +6,7 @@
 <script>
 const cmds={};let D=400;
 window.physcad={commands:{register:c=>cmds[c.id]=c,run:async(n,a)=>{if(cmds[n])return cmds[n].run(a||{});if(n==='view.camera')return{position:[0,-D,0],target:[0,0,0]};return{}}},
-ui:{addToolbarButton(){},openPanel:async()=>{},closePanel:async()=>{},toast:(...a)=>console.log(...a)},storage:{set:async()=>{},get:async()=>null},tx:(t)=>t};
+ui:{addToolbarButton(){},openPanel:async()=>{},closePanel:async()=>{},toast:(...a)=>console.log(...a)},events:{on(){}},storage:{set:async()=>{},get:async()=>null},tx:(t)=>t};
 document.getElementById('d').oninput=e=>{D=10**+e.target.value;document.getElementById('dv').textContent=D.toPrecision(3)+' mm'};
 </script><script src="../plugin/main.js"></script><style>
   html, body { margin: 0; padding: 0; overflow: hidden; height: 166px; }

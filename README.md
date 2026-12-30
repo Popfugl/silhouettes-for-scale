@@ -16,4 +16,4 @@ The silhouettes come from Parametric SVG - a 2D parametric CAD program (Not rele
 
 ## License
 
-Code: MIT. Silhouettes: see [CREDITS.md](CREDITS.md).
+Code: MIT. Silhouettes: CC0, see [CREDITS.md](CREDITS.md).
