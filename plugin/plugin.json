@@ -1,9 +1,11 @@
 {
   "id": "com.popfugl.psvg-silhouettes",
   "name": "Silhouettes for Scale",
-  "version": "0.3.3",
+  "version": "0.3.4",
   "author": "Parametric SVG",
-  "description": "Size-reference silhouettes from Parametric SVG (a bacterium to the Sun) in a band that follows the view zoom, so you always see the scale.",
+  "description": "See how big your model really is. A small panel shows familiar silhouettes, from a bacterium to the Sun, at the 3D view's current zoom: zoom in and a ladybug appears, zoom out and a horse, an oak or the Eiffel Tower takes over. 27 silhouettes, each with its real size. The toolbar button shows or hides the panel, and Insert silhouette puts any of them into a sketch at real size or the size you choose. The scale is approximate: plugins can't read the size of the 3D view yet. It makes no network requests, and all silhouettes are CC0.",
+  "homepage": "https://github.com/Popfugl/silhouettes-for-scale",
+  "license": "MIT AND CC0-1.0",
   "apiVersion": 1,
   "main": "main.js",
   "icon": "icon.svg",
